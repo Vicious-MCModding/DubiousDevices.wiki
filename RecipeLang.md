@@ -4,6 +4,7 @@ INPUTS~OUTPUTS~FLAGS;
 A list of ItemStacks in the format:
 <MATERIALNAME*COUNT>,<M2*C2>
 A list of all material names can be found here: [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html](MaterialNames)
+
 If you only need one item, a *1 is not required.
 ### Flags
 Flags are a list of strings that the recipe handler may use to determine other aspects of a recipe.
