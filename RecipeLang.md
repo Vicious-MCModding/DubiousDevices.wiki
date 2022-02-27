@@ -14,4 +14,6 @@ They follow this format: Flag1,Flag2,Flag3,Flag4
 Flags that aren't applicable to a recipe will be ignored.
 # Example 
 Yields a recipe that takes in a Warped Stem and outputs Warped Planks and has the ALLOWEXTRAOUTPUTS flag. Depending on the machine this is used in, the ALLOWEXTRAOUTPUTS flag may or may not have an effect.
+```
 <WARPED_STEM>~<WARPED_PLANKS*4>~ALLOWEXTRAOUTPUTS;
+```
