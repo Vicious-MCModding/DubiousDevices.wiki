@@ -1,5 +1,7 @@
 RecipeLang is the recipe scripting language used by various machine recipe handlers in the plugin. It works as follows:
+```
 INPUTS~OUTPUTS~FLAGS;
+```
 ### INPUTS and OUTPUTS
 A list of ItemStacks in the format:
 <MATERIALNAME*COUNT>,<M2*C2>
