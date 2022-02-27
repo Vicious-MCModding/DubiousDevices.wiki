@@ -1,4 +1,15 @@
 The Crusher is an overworld machine made primarily from deepslate and a sticky piston. 
+# Construction
+### Materials:
+* 15 of Any Deepslate block
+* 16 of Any Deepslate slab
+* 1 of Any Copper block
+* 1 Sticky Piston
+* 1 of any solid, pushable block.
+* An Output Block
+* An Input Block
+###
+# Recipes
 ## Default Recipes:
 By default the crusher acts as a recipe reversal for recipes blocks such as glowstone and iron blocks. By feeding a crusher glowstone blocks, the block will be crushed down into 4 pieces of glowstone dust, with iron blocks the iron block will become 9 ingots of iron.
 ## Extra Drops Recipes:
