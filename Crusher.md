@@ -8,6 +8,6 @@ So if the material value is 4, and you are converting bones to bonemeal, you hav
 ## Adding and Removing Recipes
 After the game has loaded for the first time, all default recipes will be generated in: plugins/recipes/dubiousdevices/Crusher.txt.
 To remove a recipe, simply delete it from the document.
-To add a recipe, see RecipeLang for more information.
+To add a recipe, see [RecipeLang](https://github.com/Vicious-MCModding/DubiousDevices/wiki/RecipeLang) for more information.
 ### Valid Flags
 - ALLOWEXTRAOUTPUTS: Allows the recipe to yield extra drops dependent on material value.
