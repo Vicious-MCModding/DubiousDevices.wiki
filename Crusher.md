@@ -18,6 +18,9 @@ The crusher can also process "irreversible" crafting recipes whereby an item can
 The maximum extra items yielded is equal to the crusher block's Material Value. 
 So if the material value is 4, and you are converting bones to bonemeal, you have a chance to get an additional 4 bonemeal as well as the default 3.
 ## Adding and Removing Recipes
+### Via Command
+Calling ``` /devicerecipe Crusher add ``` will open a recipe creation GUI.
+### Via Script
 After the game has loaded for the first time, all default recipes will be generated in: plugins/recipes/dubiousdevices/Crusher.txt.
 To remove a recipe, simply delete it from the document.
 To add a recipe, see [RecipeLang](https://github.com/Vicious-MCModding/DubiousDevices/wiki/RecipeLang) for more information.
