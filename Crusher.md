@@ -25,4 +25,5 @@ After the game has loaded for the first time, all default recipes will be genera
 To remove a recipe, simply delete it from the document.
 To add a recipe, see [RecipeLang](https://github.com/Vicious-MCModding/DubiousDevices/wiki/RecipeLang) for more information.
 ### Valid Flags
+- NONBT: Ignores damage and other data. Enabled by default for all recipes.
 - ALLOWEXTRAOUTPUTS: Allows the recipe to yield extra drops dependent on material value.
