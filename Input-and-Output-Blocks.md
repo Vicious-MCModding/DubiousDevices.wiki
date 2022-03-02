@@ -8,4 +8,4 @@ Only certain blocks are permitted for each, these are them:
 * Trapped Chests
 * Hoppers
 * Dispensers
-* Droppers=
+* Droppers
