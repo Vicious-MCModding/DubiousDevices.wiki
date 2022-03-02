@@ -4,7 +4,7 @@ Only certain blocks are permitted for each, these are them:
 # Inputs
 * Chests
 * Barrels
-#
+# Outputs
 * Trapped Chests
 * Hoppers
 * Dispensers
