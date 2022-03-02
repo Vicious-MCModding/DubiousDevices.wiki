@@ -22,6 +22,7 @@ So if the material value is 4, and you are converting bones to bonemeal, you hav
 ## Adding and Removing Recipes
 ### Via Command
 Calling ``` /devicerecipe Crusher add ``` will open a recipe creation GUI.
+Command removal is not yet supported.
 ### Via Script
 After the game has loaded for the first time, all default recipes will be generated in: plugins/recipes/dubiousdevices/Crusher.txt.
 To remove a recipe, simply delete it from the document.
