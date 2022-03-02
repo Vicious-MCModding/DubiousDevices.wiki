@@ -8,6 +8,7 @@ The Crusher is an overworld machine made primarily from deepslate and a sticky p
 * 1 of any solid, pushable block.
 * An Output Block
 * An Input Block
+### Video Tutorial (WIP)
 ###
 # Recipes
 ## Default Recipes:
