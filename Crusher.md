@@ -1,4 +1,5 @@
 The Crusher is an overworld machine made primarily from deepslate and a sticky piston. 
+![](https://i.imgur.com/9iEE7lm.png)
 # Construction
 [![Tutorial](http://img.youtube.com/vi/RgAasw-9fww/0.jpg)](http://www.youtube.com/watch?v=RgAasw-9fww "Tutorial")
 ### Materials:
