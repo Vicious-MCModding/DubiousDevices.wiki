@@ -1,7 +1,6 @@
 The Crusher is an overworld machine made primarily from deepslate and a sticky piston. 
 ![](https://i.imgur.com/9iEE7lm.png)
 # Construction
-[![Tutorial](http://img.youtube.com/vi/RgAasw-9fww/0.jpg)](http://www.youtube.com/watch?v=RgAasw-9fww "Tutorial")
 ### Materials:
 * 15 of Any Deepslate block
 * 16 of Any Deepslate slab
@@ -10,7 +9,8 @@ The Crusher is an overworld machine made primarily from deepslate and a sticky p
 * 1 of any solid, pushable block.
 * An [Output](https://github.com/Vicious-MCModding/DubiousDevices/wiki/Input-and-Output-Blocks#outputs) Block
 * An [Input](https://github.com/Vicious-MCModding/DubiousDevices/wiki/Input-and-Output-Blocks#inputs) Block
-### Video Tutorial (WIP)
+### Video Tutorial
+[![Tutorial](http://img.youtube.com/vi/RgAasw-9fww/0.jpg)](http://www.youtube.com/watch?v=RgAasw-9fww "Tutorial")
 ###
 # Recipes
 ## Viewing:
