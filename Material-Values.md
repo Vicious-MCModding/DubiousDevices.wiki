@@ -2,6 +2,7 @@ Material Values are a major mechanic of the plugin that changes how machines int
 
 # Hard Coded Values
 These blocks have their material value hardcoded for fairness
+* Oxidized Copper Blocks: 0
 * Copper Blocks: 1
 * Iron and Gold blocks: 2
 * Diamond and Emerald blocks: 3
