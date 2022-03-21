@@ -6,7 +6,7 @@
 ## [Material Value](https://github.com/Vicious-MCModding/DubiousDevices/wiki/Material-Values)
 # Customization
 ## [Recipe Lang](https://github.com/Vicious-MCModding/DubiousDevices/wiki/RecipeLang)
-## [Recipe Handlers](https://github.com/Vicious-MCModding/DubiousDevices/wiki/RecipeHandlers)
+## [Recipe Handlers](https://github.com/Vicious-MCModding/DubiousDevices/wiki/Recipe-Handlers)
 
 ## WIP 
 ### [Heavy Furnace](https://github.com/Vicious-MCModding/DubiousDevices/wiki/HeavyFurnace)
